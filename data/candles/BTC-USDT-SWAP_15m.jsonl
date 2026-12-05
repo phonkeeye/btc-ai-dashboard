@@ -19992,3 +19992,6 @@
 {"time": 1796498100000, "open": 43393.5, "high": 43473.0, "low": 43068.6, "close": 43217.5, "volume": 213652.74, "volume_currency": 2136.5274, "volume_quote": 92386385.73137}
 {"time": 1796499000000, "open": 43217.4, "high": 43561.7, "low": 42689.0, "close": 42894.7, "volume": 303561.84, "volume_currency": 3035.6184, "volume_quote": 130735434.54266}
 {"time": 1796499900000, "open": 42894.8, "high": 43319.2, "low": 42731.2, "close": 43180.7, "volume": 178405.39, "volume_currency": 1784.0539, "volume_quote": 76718281.02362}
+{"time": 1796500800000, "open": 43181.5, "high": 43582.8, "low": 43173.3, "close": 43278.2, "volume": 168780.7, "volume_currency": 1687.807, "volume_quote": 73179637.59503}
+{"time": 1796501700000, "open": 43278.6, "high": 43525.2, "low": 43124.0, "close": 43264.2, "volume": 133277.36, "volume_currency": 1332.7736, "volume_quote": 57736465.71017}
+{"time": 1796502600000, "open": 43264.2, "high": 43388.0, "low": 43074.5, "close": 43187.6, "volume": 86080.88, "volume_currency": 860.8088, "volume_quote": 37194428.58531}
